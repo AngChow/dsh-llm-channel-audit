@@ -2,6 +2,9 @@
 
 审计任意 **OpenAI 兼容端点**（官方 / 打折站 / 中转站 / new-api 自建网关）是否正规，作为 [DeepSeek Harness](https://github.com/deepseek-ai) 插件运行。
 
+> 这个仓库是 [llm-channel-audit](https://github.com/AngChow/llm-channel-audit)（Codex skill 版）的接替版本：
+> 采集与判定搬进了 DSH 插件，Python 脚本退役，判读口径作为运行时 skill 随插件提供。
+
 它回答四个问题，且每条结论都能落到可核对的证据上：
 
 1. 有没有被注入隐藏 prompt / 隐藏 role？
