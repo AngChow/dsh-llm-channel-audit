@@ -1,0 +1,7 @@
+# Insert rows for the LLM channel audit bundle.
+# Channel definitions live in the profile's user patch layer, so this row starts
+# without any endpoint configured: the tools are available, the doctor explains
+# what is missing, and nothing touches the network until a channel is declared.
+- insert:
+    - id: llm-channel-audit
+      name: llm-channel-audit

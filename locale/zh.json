@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "大模型渠道审计",
+    "description": "审计 OpenAI 兼容渠道是否被注入隐藏 prompt、是否用廉价模型冒充、token 是否虚增。凭据只存 DSH 凭据库，每条结论都带证据路径。"
+  }
+}

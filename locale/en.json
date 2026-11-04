@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LLM Channel Audit",
+    "description": "Audit OpenAI-compatible channels for hidden prompt injection, model substitution and token padding. Keys stay in the credential store; verdicts carry evidence paths."
+  }
+}

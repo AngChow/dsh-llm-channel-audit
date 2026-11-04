@@ -1,0 +1,49 @@
+{
+  "name": "llm-channel-audit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Audit OpenAI-compatible LLM channels for hidden prompt injection, model substitution and token padding; keys stay in the DSH credential store and every verdict is backed by evidence on disk.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/**/*.js",
+    "scripts/**/*.mjs",
+    "tests/**/*.mjs",
+    "cordis.patch.yml",
+    "README.md",
+    "SKILL.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg",
+    "locale/*.json"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "llm",
+    "openai-compatible",
+    "channel-audit",
+    "prompt-injection",
+    "llm-gateway"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node tests/engine.test.mjs",
+    "reanalyze": "node scripts/reanalyze.mjs"
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  }
+}
