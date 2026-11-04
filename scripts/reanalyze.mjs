@@ -94,6 +94,7 @@ const next = {
   createdAt: run.createdAt,
   probeSet: run.probeSet,
   baseline: run.baseline,
+  channels,
   analysis,
 }
 

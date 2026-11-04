@@ -441,6 +441,10 @@ async function main() {
     assert.equal(mapped.token.classification, 'fixed-offset')
     assert.equal(mapped.token.pairedBaselineModel, 'deepseek-flash')
     assert.equal(mapped.verdict.billing, 'suspicious')
+    // An explicit mapping is a declaration, not an assumption: the note must not
+    // hedge the way the positional pairing does.
+    assert.ok(mapped.notes.some(note => note.includes('modelPairs')))
+    assert.ok(!mapped.notes.some(note => note.includes('假设')))
   })
 
   const renamed = analyzeRun({
