@@ -1,6 +1,6 @@
 {
   "name": "llm-channel-audit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Audit OpenAI-compatible LLM channels for hidden prompt injection, model substitution and token padding; keys stay in the DSH credential store and every verdict is backed by evidence on disk.",
   "license": "MIT",
@@ -14,6 +14,7 @@
   },
   "files": [
     "index.js",
+    "lib",
     "lib/**/*.js",
     "scripts/**/*.mjs",
     "tests/**/*.mjs",
@@ -41,7 +42,8 @@
   },
   "scripts": {
     "test": "node tests/engine.test.mjs",
-    "reanalyze": "node scripts/reanalyze.mjs"
+    "reanalyze": "node scripts/reanalyze.mjs",
+    "prepack": "node scripts/prepack.mjs"
   },
   "engines": {
     "node": ">=20.3.0"
